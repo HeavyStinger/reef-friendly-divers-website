@@ -1660,14 +1660,8 @@ a {
 }
 
 .step-actions {
-    position: sticky;
-    bottom: 0;
-    z-index: 1;
     display: flex;
     gap: var(--space-2);
-    margin-inline: calc(var(--space-3) * -1);
-    padding: var(--space-2) var(--space-3);
-    background-color: rgb(3 22 40 / 0.95);
 }
 
 .step-actions button {
@@ -2119,11 +2113,7 @@ a.find-row:is(:hover, :focus-visible) {
     }
 
     .step-actions {
-        position: static;
         justify-content: space-between;
-        margin-inline: 0;
-        padding: 0;
-        background: none;
     }
 
     .step-next {
