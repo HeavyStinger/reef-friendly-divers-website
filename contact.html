@@ -16,8 +16,8 @@
     <script src="js/contact.js" defer></script>
     <script src="js/phone.js" defer></script>
 </head>
-<body class="contact-page">
-    <header class="site-header">
+<body>
+    <header class="site-header is-solid">
         <a class="brand" href="./">
             <img src="images/logo-ray.png" width="481" height="370" alt="">
             Reef Friendly Divers
@@ -39,25 +39,6 @@
     </header>
     <main>
         <div class="contact">
-            <div class="contact-panel">
-                <img class="contact-photo" src="https://images.pexels.com/photos/29070971/pexels-photo-29070971.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="">
-                <div class="contact-copy">
-                    <h1>Say hello from dry land.</h1>
-                    <div class="picked-tour" aria-live="polite">
-                        <p class="picked-meta">3 h / down to 12 m / Beginner</p>
-                        <p class="picked-price">US$95</p>
-                    </div>
-                    <a class="footer-location" href="https://www.google.com/maps/dir/?api=1&amp;destination=Reef+Friendly+Divers&amp;destination_place_id=ChIJh_zEcbuNXI8RzCWSCmuDcxk" target="_blank" rel="noopener"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i>Caye Caulker, Belize <span class="visually-hidden">(get directions on Google Maps)</span></a>
-                    <ul class="chips">
-                        <li><a class="chip" href="tel:+5010000000"><i class="bi bi-telephone" aria-hidden="true"></i>Call us</a></li>
-                        <li><a class="chip" href="mailto:info@example.com"><i class="bi bi-envelope" aria-hidden="true"></i>Email us</a></li>
-                        <li><a class="chip" href="https://wa.me/5010000000"><i class="bi bi-whatsapp" aria-hidden="true"></i>WhatsApp</a></li>
-                        <li><a class="chip" href="https://www.instagram.com/"><i class="bi bi-instagram" aria-hidden="true"></i>Instagram</a></li>
-                        <li><a class="chip" href="https://www.facebook.com/"><i class="bi bi-facebook" aria-hidden="true"></i>Facebook</a></li>
-                        <li><a class="chip" href="https://www.tripadvisor.com/"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z"/></svg>Tripadvisor</a></li>
-                    </ul>
-                </div>
-            </div>
             <form class="booking-form" method="post">
                 <fieldset class="topic">
                     <legend class="visually-hidden">What is this about?</legend>
@@ -96,51 +77,47 @@
                         <fieldset class="booking-fields">
                             <legend class="visually-hidden">Dive or tour</legend>
                             <fieldset class="tour-group">
-                                <legend>Dives and courses</legend>
+                                <legend>Half day tours</legend>
                                 <div class="tour-cards">
                                     <label class="tour-card">
-                                        <input class="visually-hidden" type="radio" name="tour" value="discover" data-photo="https://images.pexels.com/photos/29070971/pexels-photo-29070971.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" checked>
-                                        <span class="tour-name">Discover Scuba</span>
-                                        <span class="tour-meta">3 h / down to 12 m / Beginner</span>
-                                        <span class="tour-price">US$95</span>
+                                        <input class="visually-hidden" type="radio" name="tour" value="esmeralda" data-photo="https://images.unsplash.com/photo-1582395960020-3b30f1b49004?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" data-time="8:30 am to 1:30 pm" checked>
+                                        <span class="tour-meta"><i class="bi bi-clock" aria-hidden="true"></i>8:30–1:30</span>
+                                        <span class="tour-name">Esmeralda</span>
+                                        <span class="tour-price">US$160</span>
+                                        <span class="tour-tag">Most popular</span>
                                     </label>
                                     <label class="tour-card">
-                                        <input class="visually-hidden" type="radio" name="tour" value="certify" data-photo="https://images.pexels.com/photos/29070971/pexels-photo-29070971.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
-                                        <span class="tour-name">Open Water Course</span>
-                                        <span class="tour-meta">3 days / down to 18 m / Beginner</span>
-                                        <span class="tour-price">US$420</span>
+                                        <input class="visually-hidden" type="radio" name="tour" value="local-reef" data-photo="https://images.unsplash.com/photo-1640806878940-1e3e0eea2afe?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" data-time="8:30 am to 1:00 pm">
+                                        <span class="tour-meta"><i class="bi bi-clock" aria-hidden="true"></i>8:30–1:00</span>
+                                        <span class="tour-name">Caye Caulker Marine Reserve</span>
+                                        <span class="tour-price">US$140</span>
+                                        <span class="tour-tag">Local reef, closest to base</span>
                                     </label>
                                     <label class="tour-card">
-                                        <input class="visually-hidden" type="radio" name="tour" value="explore" data-photo="https://images.unsplash.com/photo-1640806878940-1e3e0eea2afe?q=80&amp;w=1200&amp;auto=format&amp;fit=crop">
-                                        <span class="tour-name">Reef Dive</span>
-                                        <span class="tour-meta">4 h / down to 18 m / Open Water</span>
-                                        <span class="tour-price">US$130</span>
-                                    </label>
-                                    <label class="tour-card">
-                                        <input class="visually-hidden" type="radio" name="tour" value="blue-hole" data-photo="https://images.unsplash.com/photo-1722761478075-720dc58e63d1?q=80&amp;w=1200&amp;auto=format&amp;fit=crop">
-                                        <span class="tour-name">Blue Hole Day Trip</span>
-                                        <span class="tour-meta">11 h / down to 40 m / Advanced</span>
-                                        <span class="tour-price">US$380</span>
+                                        <input class="visually-hidden" type="radio" name="tour" value="south-chapel" data-photo="https://images.unsplash.com/photo-1642963044078-c79b72603a12?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" data-time="8:30 am to 1:30 pm">
+                                        <span class="tour-meta"><i class="bi bi-clock" aria-hidden="true"></i>8:30–1:30</span>
+                                        <span class="tour-name">South Chapel</span>
+                                        <span class="tour-price">US$140</span>
+                                        <span class="tour-tag">Our signature tour</span>
                                     </label>
                                 </div>
                             </fieldset>
                             <fieldset class="tour-group">
-                                <legend>Tours from Caye Caulker</legend>
+                                <legend>Full day tours</legend>
                                 <div class="tour-cards">
                                     <label class="tour-card">
-                                        <input class="visually-hidden" type="radio" name="tour" value="shark-ray" data-photo="https://images.unsplash.com/photo-1582395960020-3b30f1b49004?q=80&amp;w=1200&amp;auto=format&amp;fit=crop">
-                                        <span class="tour-name">Shark Ray Alley</span>
-                                        <span class="tour-meta">Down to 5 m / Beginner</span>
+                                        <input class="visually-hidden" type="radio" name="tour" value="turneffe-north" data-photo="https://images.unsplash.com/photo-1586508577428-120d6b072945?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" data-time="8:00 am to 3:00 pm">
+                                        <span class="tour-meta"><i class="bi bi-clock" aria-hidden="true"></i>8:00–3:00</span>
+                                        <span class="tour-name">Turneffe North</span>
+                                        <span class="tour-price">US$220</span>
+                                        <span class="tour-tag">World class diving</span>
                                     </label>
                                     <label class="tour-card">
-                                        <input class="visually-hidden" type="radio" name="tour" value="coral-gardens" data-photo="https://images.unsplash.com/photo-1640806878940-1e3e0eea2afe?q=80&amp;w=1200&amp;auto=format&amp;fit=crop">
-                                        <span class="tour-name">Coral Gardens</span>
-                                        <span class="tour-meta">5 to 12 m / Open Water</span>
-                                    </label>
-                                    <label class="tour-card">
-                                        <input class="visually-hidden" type="radio" name="tour" value="hol-chan" data-photo="https://images.unsplash.com/photo-1543933756-f1e68f5a3a80?q=80&amp;w=1200&amp;auto=format&amp;fit=crop">
-                                        <span class="tour-name">Hol Chan Marine Reserve</span>
-                                        <span class="tour-meta">6 to 18 m / Open Water</span>
+                                        <input class="visually-hidden" type="radio" name="tour" value="spanish-bay" data-photo="https://images.unsplash.com/photo-1633978077821-6b1b16a176a4?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" data-time="8:00 am to 2:00 pm">
+                                        <span class="tour-meta"><i class="bi bi-clock" aria-hidden="true"></i>8:00–2:00</span>
+                                        <span class="tour-name">Spanish Bay</span>
+                                        <span class="tour-price">US$200</span>
+                                        <span class="tour-tag">Mini wall</span>
                                     </label>
                                 </div>
                             </fieldset>
@@ -197,7 +174,7 @@
                                 <textarea id="message" name="message" rows="3"></textarea>
                             </div>
                         </div>
-                        <p class="form-pick">Booking: <strong>Discover Scuba, US$95</strong> <span></span></p>
+                        <p class="form-pick">Booking: <strong>Esmeralda, US$160</strong> <span></span></p>
                         <p class="form-note">We reply by email.</p>
                     </section>
                 </div>
@@ -207,6 +184,56 @@
                 </div>
                 <p class="form-status" role="status"></p>
             </form>
+            <div class="contact-panel">
+                <img class="contact-photo" src="https://images.unsplash.com/photo-1582395960020-3b30f1b49004?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="">
+                <div class="contact-copy">
+                    <h1>Say hello from dry land.</h1>
+                    <div class="picked-tour" aria-live="polite">
+                        <p class="picked-meta">8:30 am to 1:30 pm</p>
+                        <p class="picked-price">US$160</p>
+                    </div>
+                    <div class="tour-summaries">
+                        <div class="tour-summary" data-tour="esmeralda">
+                            <p>Our most popular dive site: coral canyons with reef sharks, nurse sharks, turtles and rays.</p>
+                            <dl class="tour-details">
+                                <div><dt><i class="bi bi-geo-alt" aria-hidden="true"></i>Dive sites</dt><dd>Tackle Box and Esmeralda</dd></div>
+                                <div><dt><i class="bi bi-sun" aria-hidden="true"></i>Surface interval</dt><dd>One stop in San Pedro</dd></div>
+                                <div class="tour-wide"><dt><i class="bi bi-eye" aria-hidden="true"></i>What you might see</dt><dd>Caribbean grey reef sharks, nurse sharks, turtles and rays.</dd></div>
+                            </dl>
+                        </div>
+                        <div class="tour-summary" data-tour="local-reef" hidden>
+                            <p>The closest dive sites to our base, with thriving corals, tropical fish and canyons to dive between.</p>
+                            <dl class="tour-details">
+                                <div><dt><i class="bi bi-geo-alt" aria-hidden="true"></i>Dive sites</dt><dd>Rock Beauty and Caye Caulker Canyons</dd></div>
+                                <div><dt><i class="bi bi-sun" aria-hidden="true"></i>Surface interval</dt><dd>At Shark Ray Alley</dd></div>
+                                <div class="tour-wide"><dt><i class="bi bi-eye" aria-hidden="true"></i>What you might see</dt><dd>Many tropical fish. Lobsters and crabs are shy, but we spot them too.</dd></div>
+                            </dl>
+                        </div>
+                        <div class="tour-summary" data-tour="south-chapel" hidden>
+                            <p>Vibrant coral in a very wild area. We remove invasive lionfish here, then make fresh ceviche on board.</p>
+                            <dl class="tour-details">
+                                <div class="tour-wide"><dt><i class="bi bi-sun" aria-hidden="true"></i>Surface interval</dt><dd>On board, with fresh lionfish ceviche</dd></div>
+                                <div class="tour-wide"><dt><i class="bi bi-eye" aria-hidden="true"></i>What you might see</dt><dd>Lobsters, crabs, schools of tropical fish, sharks, turtles and rays, and possibly manatees during the surface interval.</dd></div>
+                            </dl>
+                        </div>
+                        <div class="tour-summary" data-tour="turneffe-north" hidden>
+                            <p>Wall dives and coral formations at Turneffe Atoll, about an hour by boat. Snorkel the shallow reefs between dives.</p>
+                            <dl class="tour-details">
+                                <div><dt><i class="bi bi-sun" aria-hidden="true"></i>Surface interval</dt><dd>Snorkel the shallow reefs around the atoll</dd></div>
+                                <div><dt><i class="bi bi-check2-circle" aria-hidden="true"></i>Included</dt><dd>Belizean lunch, water and fruit</dd></div>
+                                <div class="tour-wide"><dt><i class="bi bi-eye" aria-hidden="true"></i>What you might see</dt><dd>We often spot turtles, eagle rays, moray eels, lobsters and colorful tropical fish.</dd></div>
+                            </dl>
+                        </div>
+                        <div class="tour-summary" data-tour="spanish-bay" hidden>
+                            <p>Coral canyons and a sloping wall full of sea life, only 45 minutes away by boat.</p>
+                            <dl class="tour-details">
+                                <div><dt><i class="bi bi-sun" aria-hidden="true"></i>Surface interval</dt><dd>We prepare ceviche for everyone on board</dd></div>
+                                <div><dt><i class="bi bi-check2-circle" aria-hidden="true"></i>Included</dt><dd>Water, fruit and ceviche</dd></div>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
         <section class="find" aria-labelledby="find-title">
             <div>

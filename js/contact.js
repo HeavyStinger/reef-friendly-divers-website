@@ -16,6 +16,7 @@ const formPickName = formPick.querySelector("strong");
 const formPickTrip = formPick.querySelector("span");
 const formStatus = form.querySelector(".form-status");
 const photo = document.querySelector(".contact-photo");
+const summaries = document.querySelector(".tour-summaries");
 const heading = document.querySelector(".contact-copy h1");
 const greeting = heading.textContent;
 const picked = document.querySelector(".picked-tour");
@@ -41,11 +42,14 @@ function showTour() {
     const input = form.querySelector('input[name="tour"]:checked');
     const card = input.closest(".tour-card");
     const name = card.querySelector(".tour-name").textContent;
-    const price = card.querySelector(".tour-price")?.textContent ?? "";
+    const price = card.querySelector(".tour-price").textContent;
 
-    pickedMeta.textContent = card.querySelector(".tour-meta").textContent;
+    pickedMeta.textContent = input.dataset.time;
     pickedPrice.textContent = price;
-    formPickName.textContent = price ? `${name}, ${price}` : name;
+    for (const summary of summaries.children) {
+        summary.hidden = summary.dataset.tour !== input.value;
+    }
+    formPickName.textContent = `${name}, ${price}`;
     showHeading();
 
     if (photo.getAttribute("src") !== input.dataset.photo) {
@@ -121,7 +125,7 @@ function goTo(index) {
     activeSteps()[current].querySelector("h2").focus({ preventScroll: true });
 
     const { top } = progress.getBoundingClientRect();
-    if (top < 0 || top > window.innerHeight * 0.4) {
+    if (top < document.querySelector(".site-header").offsetHeight || top > window.innerHeight * 0.4) {
         progress.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth" });
     }
 
@@ -138,6 +142,7 @@ function showTopic() {
     current = 0;
     progress.hidden = asking;
     picked.hidden = asking;
+    summaries.hidden = asking;
     formPick.hidden = asking;
     message.required = asking;
     detailsHeading.textContent = asking ? "What would you like to know?" : "Who should we reply to?";
@@ -179,6 +184,22 @@ form.addEventListener("submit", (event) => {
 
     // Replace with real sending once the email service is set up.
     formStatus.textContent = "Online sending is not set up yet, so this was not sent. Please contact us by WhatsApp, phone or email.";
+});
+
+// A click or tap on a tour card moves straight on. Arrow keys also "click" radios while
+// someone is only browsing the tours, so keyboard users move on with Enter or the button.
+let usingPointer = false;
+
+steps[0].addEventListener("pointerdown", () => {
+    usingPointer = true;
+});
+steps[0].addEventListener("keydown", () => {
+    usingPointer = false;
+});
+steps[0].addEventListener("click", (event) => {
+    if (usingPointer && event.target.name === "tour") {
+        goTo(1);
+    }
 });
 
 back.addEventListener("click", () => goTo(current - 1));
