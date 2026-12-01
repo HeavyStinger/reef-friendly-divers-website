@@ -724,6 +724,7 @@ a {
     margin-top: var(--space-1);
     font: 700 1.75rem / 1 "Barlow Condensed", sans-serif;
     color: #ffd27a;
+    white-space: nowrap;
 }
 
 .step-arrow {
