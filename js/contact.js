@@ -20,7 +20,7 @@ const summaries = document.querySelector(".tour-summaries");
 const heading = document.querySelector(".contact-copy h1");
 const greeting = heading.textContent;
 const picked = document.querySelector(".picked-tour");
-const pickedMeta = picked.querySelector(".picked-meta");
+const pickedTime = picked.querySelector(".picked-time");
 const pickedPrice = picked.querySelector(".picked-price");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const easing = "cubic-bezier(0.22, 1, 0.36, 1)";
@@ -44,7 +44,7 @@ function showTour() {
     const name = card.querySelector(".tour-name").textContent;
     const price = card.querySelector(".tour-price").textContent;
 
-    pickedMeta.textContent = input.dataset.time;
+    pickedTime.textContent = input.dataset.time;
     pickedPrice.textContent = price;
     for (const summary of summaries.children) {
         summary.hidden = summary.dataset.tour !== input.value;
